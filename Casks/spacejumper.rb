@@ -1,6 +1,6 @@
 cask "spacejumper" do
-  version "0.8.0"
-  sha256 "6579dbc633e522340363886f89812d97981ea03c98e603fbb51a9b3196f4f4ab"
+  version "0.9.0"
+  sha256 "122db358366f1a2246c76b245ed6189ec25a14167a5aed612627b6cb118eeb66"
 
   url "https://github.com/alberti42/SpaceJumper/releases/download/v#{version}/SpaceJumper.zip"
   name "SpaceJumper"
